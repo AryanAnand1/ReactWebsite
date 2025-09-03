@@ -1,7 +1,14 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: 'Arial', sans-serif;
   overflow-x: hidden;
+  background-color: #000;
+  color: white;
+  scroll-behavior: smooth;
 }
 
 section {
@@ -12,4 +19,23 @@ section {
   color: white;
   font-size: 3rem;
   text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Smooth scrolling for better animations */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default margins and paddings */
+h1, h2, h3, p {
+  margin: 0;
+  padding: 0;
+}
+
+/* Global text selection */
+::selection {
+  background: rgba(255, 107, 53, 0.3);
+  color: white;
 }
